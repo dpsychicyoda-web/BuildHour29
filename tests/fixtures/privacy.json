@@ -1,0 +1,30 @@
+{
+  "description": "Synthetic examples for API and browser validation.",
+  "reject": [
+    {"kind": "pan", "question": "Can I use ABCDE0000X for this SIP?"},
+    {"kind": "pan", "question": "What is the exit load? My PAN is A B C D E-0 0 0 0-X."},
+    {"kind": "aadhaar", "question": "Aadhaar no. 0000-0000-0000. What is the benchmark?"},
+    {"kind": "aadhaar", "question": "Can I use ００００ ００００ ００００ here?"},
+    {"kind": "account", "question": "Minimum SIP? My a/c no. is 000/000/000/000."},
+    {"kind": "account", "question": "My account number is TEST-001."},
+    {"kind": "otp", "question": "The one-time password is 0 0 0 0 0 0."},
+    {"kind": "otp", "question": "Verification code: 001."},
+    {"kind": "email", "question": "Send the statement to demo.user+faq@example.invalid."},
+    {"kind": "email", "question": "Email demo @ example . invalid."},
+    {"kind": "phone", "question": "Call +91 (00000) 00000 about my statement."},
+    {"kind": "phone", "question": "Here is 00000​.00000 for a callback."},
+    {"kind": "ambiguous", "question": "What is the benchmark? 0000"},
+    {"kind": "ambiguous", "question": "Is 00-00-00 needed?"},
+    {"kind": "ambiguous", "question": "How do I download a statement for 00000000000?"}
+  ],
+  "accept": [
+    "What is the expense ratio of HDFC Large Cap Fund Direct Growth?",
+    "What is the minimum SIP for HDFC Flexi Cap Direct Plan Growth?",
+    "What is the lock-in period for HDFC ELSS Tax Saver Fund Direct Plan Growth?",
+    "Is the benchmark NIFTY 500 Total Return Index?",
+    "Can I start a SIP of ₹1,000 in HDFC Mid Cap?",
+    "What is the exit load if I sell within 1 year?",
+    "Compare 3-year returns of Large Cap and Flexi Cap.",
+    "How do I download an account statement?"
+  ]
+}

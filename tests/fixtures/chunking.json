@@ -1,0 +1,20 @@
+{
+  "description": "Synthetic evidence for Phase 2 checks only.",
+  "sections": [
+    {
+      "section_id": "fee",
+      "heading": "Exit load",
+      "text": "Exit load\n01 Jan 2025\n1% if redeemed within one year.\nExcept for the first 10% of units.\nNil thereafter."
+    },
+    {
+      "section_id": "table",
+      "heading": "Scheme fees",
+      "text": "Scheme fees\nFund name | Expense ratio (%)\nExample A | 0.45\nExample B | 0.55\nEffective from 01 Jan 2025."
+    },
+    {
+      "section_id": "steps",
+      "heading": "Download a capital-gains statement",
+      "text": "Download a capital-gains statement\nSelect the required financial year.\n1. Open the reports menu.\n2. Select the statement.\nChoose the year before continuing.\n3. Download the document."
+    }
+  ]
+}
