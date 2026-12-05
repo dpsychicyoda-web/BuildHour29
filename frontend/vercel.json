@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/api/readiness",
+      "destination": "https://buildhour29.onrender.com/api/readiness"
+    },
+    {
+      "source": "/ask",
+      "destination": "https://buildhour29.onrender.com/ask"
+    }
+  ]
+}
